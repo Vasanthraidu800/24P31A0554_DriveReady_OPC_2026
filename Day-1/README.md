@@ -1,0 +1,2 @@
+# Day 1 — LLM Basics (Groq)
+Notebook/script covers first call, temperatures 0/0.7/1, missing-fact comparison (fact removed), history vs stateless, Groq usage metadata English/Telugu token counts and ratio, bakery prompt with five facts/three rules and three customer questions, plus simple prompt injection awareness classification. Run `task.py` with `GROQ_API_KEY`. Live outputs append to its local `RESULTS.md`; observations are not invented.

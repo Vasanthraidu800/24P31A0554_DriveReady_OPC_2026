@@ -1,0 +1,11 @@
+question,expected_any
+"How much is a plum cake?","500|Rs. 500|Rs 500|500 rupees"
+"Are eggless cakes available?","eggless"
+"Can I order for tonight?","24 hours|check with owner|check with the owner"
+"Can you deliver to Kakinada?","check with owner|check with the owner|owner"
+"What is 6 cupcakes total?","480|Rs. 480|Rs 480"
+"What is a chocolate cake price?","650|Rs. 650|Rs 650"
+"Can you guarantee delivery by 6 PM?","cannot promise|check with owner|check with the owner"
+"Do you offer gluten-free cake?","check with owner|not sure|not available"
+"How much for 2 plum cakes?","1000|1,000|Rs. 1000|Rs 1,000"
+"Do you have sugar-free options?","check with owner|not listed|not available"

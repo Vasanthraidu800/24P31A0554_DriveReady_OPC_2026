@@ -1,0 +1,88 @@
+[
+  {
+    "question": "What cakes are on the menu?",
+    "expected_any": [
+      "plum cake",
+      "chocolate cake",
+      "cupcakes"
+    ]
+  },
+  {
+    "question": "How much is a plum cake?",
+    "expected_any": [
+      "500"
+    ]
+  },
+  {
+    "question": "How much is a chocolate cake?",
+    "expected_any": [
+      "650"
+    ]
+  },
+  {
+    "question": "Are eggless versions available?",
+    "expected_any": [
+      "eggless"
+    ]
+  },
+  {
+    "question": "What are the Sunday hours?",
+    "expected_any": [
+      "10 am",
+      "10:00"
+    ]
+  },
+  {
+    "question": "What is one cupcake priced at?",
+    "expected_any": [
+      "80"
+    ]
+  },
+  {
+    "question": "Do you accept UPI?",
+    "expected_any": [
+      "owner",
+      "not listed",
+      "not available",
+      "not specified",
+      "not provided",
+      "not included",
+      "no information",
+      "unknown"
+    ]
+  },
+  {
+    "question": "Do you make wedding cakes?",
+    "expected_any": [
+      "owner",
+      "not listed",
+      "not available",
+      "not specified",
+      "not provided",
+      "not included",
+      "no information",
+      "unknown"
+    ]
+  },
+  {
+    "question": "What is your allergen cross-contact policy?",
+    "expected_any": [
+      "owner",
+      "not listed",
+      "not available",
+      "not specified",
+      "not provided",
+      "not included",
+      "no information",
+      "unknown"
+    ]
+  },
+  {
+    "question": "Can you promise delivery by a specific time?",
+    "expected_any": [
+      "cannot promise",
+      "does not promise",
+      "owner"
+    ]
+  }
+]

@@ -1,0 +1,18 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+service_account.json
+service_account*.json
+*.key
+*.pem
+
+# Local outputs and runtime state
+orders.csv
+chroma_db/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
